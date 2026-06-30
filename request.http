@@ -1,0 +1,66 @@
+GET http://localhost:3001/lugares
+
+###
+POST http://localhost:3001/lugares
+Content-Type: application/json
+
+{
+ "name": "Iglesia Nuestra Señora del Rosario",
+ "description": "Ubicada en Ginebra, es un hermoso lugar de encuentro y oración, la parroquia también se destaca por su arquitectura neoclásica, siendo considerada una de las iglesias más hermosas del departamento del Valle del Cauca.",
+ "images": "/uploads/basilica.jpg",
+ "city": "Ginebra",
+ "features": { "esLugarAbierto": 0, "esLugarReligioso": 1, "esGratis": 1, "permiteMascotas": 0, "esRural": 0, "esAventura": 0, "esAccesibleDiscapacidad": 1, "tieneParqueadero": 1, "esFamiliar": 1, "tieneZonaCamping": 0, "tieneRestaurante": 0, "esEducativo": 0, "requiereReserva": 0, "esPatrimonioCultural": 0, "sePuedeBailar": 0, "aceptaPagoTarjeta": 0, "tieneZonaServicios": 0, "permiteEntradaDeComida": 0, "permiteEntradaDeLicor": 0, "tieneHabitaciones": 0}   
+}
+
+###
+GET http://localhost:3001/lugares/69a7ef09cb13fde53ce736a2
+
+###
+GET http://localhost:3001/login
+
+###
+GET http://localhost:3001/login/69d5f7093e8f805f3aced506
+
+###
+PATCH http://localhost:3001/login/69d5f7093e8f805f3aced506
+Content-Type: application/json
+
+{
+ "preferences": { "esLugarAbierto": 0, "esLugarReligioso": 1, "esGratis": 1, "permiteMascotas": 0, "esRural": 0, "esAventura": 0, "esAccesibleDiscapacidad": 1, "tieneParqueadero": 1, "esFamiliar": 1, "tieneZonaCamping": 0, "tieneRestaurante": 0, "esEducativo": 0, "requiereReserva": 0, "esPatrimonioCultural": 0, "sePuedeBailar": 0, "aceptaPagoTarjeta": 0, "tieneZonaServicios": 0, "permiteEntradaDeComida": 0,	"permiteEntradaDeLicor": 0, "tieneHabitaciones": 0}
+}
+
+###
+POST http://localhost:3001/login/ingreso
+Content-Type: application/json
+
+{
+ "correo": "salomon@test.com",
+ "contraseña": "test1234"
+}
+
+###
+PATCH  http://localhost:3001/login/update
+Content-Type: application/json
+
+{
+    "correo": "salomon@test.com",
+    "contraseña": "test1234",
+    "preferences": { "esLugarAbierto": 0, "esLugarReligioso": 1, "esGratis": 1, "permiteMascotas": 0, "esRural": 0, "esAventura": 0, "esAccesibleDiscapacidad": 1, "tieneParqueadero": 1, "esFamiliar": 1, "tieneZonaCamping": 0, "tieneRestaurante": 0, "esEducativo": 0, "requiereReserva": 0, "esPatrimonioCultural": 0, "sePuedeBailar": 0, "aceptaPagoTarjeta": 0, "tieneZonaServicios": 0, "permiteEntradaDeComida": 0,	"permiteEntradaDeLicor": 0, "tieneHabitaciones": 0}
+}
+#####
+POST http://localhost:3001/login/preferences
+Content-Type: application/json
+
+{
+ "correo": "salomon@test.com",
+ "contraseña": "test1234"
+}
+###
+POST http://localhost:3001/login/registro
+Content-Type: application/json
+
+{
+ "usuario": "Nestor Galves",
+ "correo": "nestor@test.com",
+ "contraseña": "test1234"
+}
